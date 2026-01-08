@@ -1,0 +1,41 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.master.cs" Inherits="MyWebsite3.Site1" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styleSheet1.css">
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+ <table border="1">
+  <tr>
+      <th><img src="DG%20Royalty.png" width="300" /></th>
+      <th colspan="3" class ="Master-Header">DG Royalty</th>
+  </tr>
+  <tr>
+      <th><a href="HomePage.aspx">Home Page</a></th>
+      <th><a href="Timetable.aspx">Time Table</a></th>
+      <th><a href="Registration.aspx">Registration</a></th>
+      <th><a href="products.aspx">Our Products</a></th>
+  </tr>
+  <tr>
+    <th colspan ="4">
+        <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+        </asp:ContentPlaceHolder></th>
+ </tr>
+ <tr>
+    <th colspan="4">
+        <footer class="luxury-footer">
+            <div class="footer-brand">DG Royalty</div>
+            <div class="footer-tagline">Timeless Luxury & Prestige</div>
+            <div class="footer-copy">© 2026 DG Royalty. All rights reserved.</div>
+        </footer>
+    </th>
+</tr>
+ </table>
+</body>
+</html>

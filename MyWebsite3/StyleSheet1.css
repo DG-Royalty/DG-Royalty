@@ -1,0 +1,61 @@
+﻿body {
+    background-color: #0c2821;
+    margin: 0;
+    padding: 0;
+    color: whitesmoke;
+    font-family: Arial;
+}
+
+a {
+    color: #8c6b1f;
+    font-weight: bold;
+}
+
+.Master-Header {
+    font-size: 24px;
+    font-weight: bold;
+    color: #8c6b1f;
+}
+
+.Small-Header {
+    font-weight: bold;
+    color: goldenrod;
+}
+
+.luxury-footer {
+    background-color: #081a16;
+    text-align: center;
+    padding: 30px 0;
+    margin-top: 40px;
+    border-top: 1px solid #8c6b1f;
+}
+
+.footer-brand {
+    font-size: 22px;
+    font-weight: bold;
+    color: #8c6b1f;
+    letter-spacing: 2px;
+}
+
+.footer-tagline {
+    font-size: 14px;
+    color: goldenrod;
+    margin-top: 6px;
+}
+
+.footer-copy {
+    font-size: 12px;
+    color: #cccccc;
+    margin-top: 12px;
+}
+
+.footer-brand:hover {
+    color: #d4af37;
+    transition: 0.3s;
+}
+.Master-Table {
+    border-collapse: collapse;
+    border-spacing: 0;
+    margin: 0;
+    width: 100%;
+}
